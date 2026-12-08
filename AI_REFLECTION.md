@@ -1,5 +1,6 @@
 **Tools:** I used ChatGPT to help interpret the Lab 10 requirements, draft a plan, review the C++ array-and-loop structure, and prepare test cases. 
 I used a C++17 compiler to compile and run the program. ChatGPT did not supply the test results; the results below came from running the program.
+I honestly enjoy running the program because that is when I feel that I did something right or wrong.
 
 **One decision:** I kept the required `winningDigits` and `player` arrays and used separate loops to generate the winning digits, read the player's digits
 and compare matching positions. 
